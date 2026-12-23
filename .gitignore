@@ -1,0 +1,78 @@
+# ==============================================================================
+# ParkSense .gitignore
+# ==============================================================================
+
+# --- PlatformIO ---
+.pio/
+firmware/.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+
+# --- Flutter / Dart ---
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+**/build/
+*.iml
+*.ipr
+*.iws
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+doc/api/
+coverage/
+
+# --- Android ---
+**/android/.gradle/
+**/android/local.properties
+**/android/captures/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/gradle/wrapper/gradle-wrapper.jar
+**/android/**/GeneratedPluginRegistrant.java
+**/android/**/GeneratedPluginRegistrant.m
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# --- Firebase & Cloud Credentials ---
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
+.firebaserc
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+*service-account*.json
+*firebase-adminsdk*.json
+
+# --- Environment & Secrets ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+key.properties
+secrets/
+
+# --- IDEs & Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS & Logs ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+logs/
