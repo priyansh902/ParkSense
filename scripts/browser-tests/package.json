@@ -1,0 +1,13 @@
+{
+  "name": "parksense-browser-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright browser automation and evidence capture for ParkSense Flutter Web",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0"
+  }
+}

@@ -76,3 +76,9 @@ Thumbs.db
 desktop.ini
 *.log
 logs/
+
+# --- Browser Automation (Playwright / Node) ---
+node_modules/
+**/node_modules/
+test-results/
+playwright-report/
